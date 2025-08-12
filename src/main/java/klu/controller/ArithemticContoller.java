@@ -13,6 +13,6 @@ public class ArithemticContoller {
 	@GetMapping("/add/{A}/{B}")
 	public String add(@PathVariable("A") int a, @PathVariable("B") int b)
 	 {
-	  return "Addition of num 1: " + a + "and num2: "+ b+ " is "+(a+b);
+	  return "" +(a+b);
 	 }
 }
